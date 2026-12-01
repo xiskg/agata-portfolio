@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 const title = "Agata Domingues — Backend Software Engineer";
-const description = "Backend software engineer portfolio — Go, distributed systems, and AI-assisted engineering.";
+const description = "Backend software engineer — Go services, API integrations, and distributed systems.";
 
 export const metadata: Metadata = {
   title,
